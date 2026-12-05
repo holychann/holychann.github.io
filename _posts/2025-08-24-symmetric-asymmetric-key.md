@@ -2,7 +2,7 @@
 title: "[암호학] 대칭키와 비대칭키 이해하기"
 date: 2025-08-24 02:37:57 +0900
 categories: [보안]
-tags: []
+tags: [cryptography]
 image:
   path: /assets/img/posts/symmetric-asymmetric-key/cover.png
   alt: 대칭키와 비대칭키 이해하기

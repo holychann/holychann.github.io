@@ -2,7 +2,7 @@
 title: "[보안] CSRF 공격"
 date: 2025-10-26 03:57:57 +0900
 categories: [보안]
-tags: []
+tags: [web]
 image:
   path: /assets/img/posts/csrf-attack/cover.png
   alt: CSRF 공격

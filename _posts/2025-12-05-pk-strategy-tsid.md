@@ -2,7 +2,7 @@
 title: "[스프링] PK 생성 전략과 TSID"
 date: 2025-12-05 04:00:44 +0900
 categories: [스프링]
-tags: []
+tags: [db]
 image:
   path: /assets/img/posts/pk-strategy-tsid/cover.png
   alt: PK 생성 전략과 TSID

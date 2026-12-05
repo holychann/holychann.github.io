@@ -2,7 +2,7 @@
 title: "Redis를 도입했는데 왜 DB에 부하가 생길까?"
 date: 2026-07-18 04:18:01 +0900
 categories: [데이터베이스]
-tags: []
+tags: [cache]
 image:
   path: /assets/img/posts/cache-stampede-penetration/cover.png
   alt: Redis를 도입했는데 왜 DB에 부하가 생길까?

@@ -2,7 +2,7 @@
 title: "[스프링] 트랜잭션 내에서 외부 API 호출 시 문제점"
 date: 2025-08-27 03:43:59 +0900
 categories: [스프링]
-tags: []
+tags: [transaction]
 image:
   path: /assets/img/posts/external-api-in-transaction/cover.png
   alt: 트랜잭션 내에서 외부 API 호출 시 문제점

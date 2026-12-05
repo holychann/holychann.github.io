@@ -91,6 +91,27 @@ giscus GitHub 앱은 이 저장소에만 설치돼 있다. 슬러그(URL)를 바
 8. 링크(`https://blog.holychan.dev/posts/<슬러그>/`)를 전달한다.
    Actions 결과·라이브 페이지 확인은 하지 않는다 (사용자 요청). 사용자가 따로 요청할 때만 확인한다.
 
+## 태그 규칙
+
+- 글당 꼭 필요한 태그만 1~2개 붙인다.
+- 제품·기술 이름 대신 범용 주제어를 써서 비슷한 글이 한 태그로 묶이게 한다
+  (MySQL·PostgreSQL·DynamoDB → `db`, Redis → `cache`, Kafka·RabbitMQ → `message-queue`).
+- 새 글은 아래 목록에서 먼저 고른다. 맞는 것이 없을 때만 새 태그를 만들고 이 목록에 추가한다.
+
+| 태그 | 묶는 주제 |
+| --- | --- |
+| `db` | RDB·NoSQL 전반, 인덱스, 디스크 I/O, PK 전략 |
+| `cache` | Redis, 캐시 전략·장애 |
+| `transaction` | 트랜잭션 경계, 전파 |
+| `aop` | 프록시 패턴, 프록시 팩토리, AOP |
+| `auth` | 인증·인가, 자격 증명 관리 (Spring Security, IAM) |
+| `web` | 쿠키, CSRF 등 브라우저·HTTP 동작 |
+| `cryptography` | 대칭키·비대칭키, 전자 서명 |
+| `message-queue` | 메시지 브로커 |
+| `ci-cd` | 빌드·배포 파이프라인 |
+| `monitoring` | 메트릭 수집, 대시보드 |
+| `aws` | AWS 서비스 운영 |
+
 ## Chirpy 주의사항
 
 - `description`이 비면 본문 앞부분이 meta description/목록 요약으로 쓰인다.

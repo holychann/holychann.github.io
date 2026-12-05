@@ -2,7 +2,7 @@
 title: "DB는 디스크에서 어떻게 데이터를 읽을까?"
 date: 2026-08-30 04:24:56 +0900
 categories: [데이터베이스]
-tags: []
+tags: [db]
 image:
   path: /assets/img/posts/sequential-vs-random-io/cover.png
   alt: "DB는 디스크에서 어떻게 데이터를 읽을까?"

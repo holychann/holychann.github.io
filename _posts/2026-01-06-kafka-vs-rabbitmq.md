@@ -2,7 +2,7 @@
 title: "[아키텍처] Kafka 와 RabbitMQ 비교와 선택의 이유"
 date: 2026-01-06 04:02:34 +0900
 categories: [아키텍처]
-tags: []
+tags: [message-queue]
 image:
   path: /assets/img/posts/kafka-vs-rabbitmq/cover.png
   alt: Kafka 와 RabbitMQ 비교와 선택의 이유

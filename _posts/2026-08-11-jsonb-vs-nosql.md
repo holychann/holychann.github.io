@@ -2,7 +2,7 @@
 title: "가변적인 데이터를 저장하는 방법: RDB의 JSONB vs NoSQL"
 date: 2026-08-11 04:21:08 +0900
 categories: [데이터베이스]
-tags: []
+tags: [db]
 image:
   path: /assets/img/posts/jsonb-vs-nosql/cover.png
   alt: "가변적인 데이터를 저장하는 방법: RDB의 JSONB vs NoSQL"

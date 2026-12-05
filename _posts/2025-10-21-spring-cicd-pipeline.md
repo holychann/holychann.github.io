@@ -2,7 +2,7 @@
 title: "[DevOps] 스프링 CI/CD 파이프라인 직접 구축"
 date: 2025-10-21 03:52:33 +0900
 categories: [DevOps]
-tags: []
+tags: [ci-cd]
 render_with_liquid: false
 image:
   path: /assets/img/posts/spring-cicd-pipeline/cover.png

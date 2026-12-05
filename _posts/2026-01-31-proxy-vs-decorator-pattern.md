@@ -2,7 +2,7 @@
 title: "[스프링] 프록시 패턴과 데코레이터 패턴"
 date: 2026-01-31 04:12:05 +0900
 categories: [스프링]
-tags: []
+tags: [aop]
 image:
   path: /assets/img/posts/proxy-vs-decorator-pattern/cover.png
   alt: 프록시 패턴과 데코레이터 패턴

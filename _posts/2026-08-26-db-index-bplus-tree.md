@@ -2,7 +2,7 @@
 title: "DB 인덱스가 B+Tree 계열 자료구조를 사용하는 이유"
 date: 2026-08-26 04:22:54 +0900
 categories: [데이터베이스]
-tags: []
+tags: [db]
 image:
   path: /assets/img/posts/db-index-bplus-tree/cover.png
   alt: "DB 인덱스가 B+Tree 계열 자료구조를 사용하는 이유"

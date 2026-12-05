@@ -2,7 +2,7 @@
 title: "[스프링] 프록시 팩토리"
 date: 2026-02-03 04:13:18 +0900
 categories: [스프링]
-tags: []
+tags: [aop]
 image:
   path: /assets/img/posts/spring-proxy-factory/cover.png
   alt: 프록시 팩토리

@@ -2,7 +2,7 @@
 title: "Redis 에서 파이프라이닝을 적용했는데 왜 느려질까?"
 date: 2026-07-20 04:19:38 +0900
 categories: [데이터베이스]
-tags: []
+tags: [cache]
 image:
   path: /assets/img/posts/redis-pipelining-slower/cover.png
   alt: "Redis 에서 파이프라이닝을 적용했는데 왜 느려질까?"

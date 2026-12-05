@@ -2,7 +2,7 @@
 title: "[암호학] 디지털 서명(전자 서명)"
 date: 2025-08-25 03:32:21 +0900
 categories: [보안]
-tags: []
+tags: [cryptography]
 image:
   path: /assets/img/posts/digital-signature/cover.png
   alt: 디지털 서명(전자 서명)

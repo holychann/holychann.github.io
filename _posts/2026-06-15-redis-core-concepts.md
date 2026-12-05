@@ -2,7 +2,7 @@
 title: "Redis를 도입하며 정리한 핵심 개념"
 date: 2026-06-15 04:16:40 +0900
 categories: [데이터베이스]
-tags: []
+tags: [cache]
 image:
   path: /assets/img/posts/redis-core-concepts/cover.png
   alt: Redis를 도입하며 정리한 핵심 개념

@@ -2,7 +2,7 @@
 title: "DynamoDB에서 발생한 저장 지연의 원인을 찾아서"
 date: 2026-10-23 04:25:56 +0900
 categories: [데이터베이스]
-tags: []
+tags: [db, aws]
 image:
   path: /assets/img/posts/dynamodb-write-throttling/cover.png
   alt: "DynamoDB에서 발생한 저장 지연의 원인을 찾아서"

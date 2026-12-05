@@ -2,7 +2,7 @@
 title: "[스프링] Transaction 전파"
 date: 2025-08-29 03:50:20 +0900
 categories: [스프링]
-tags: []
+tags: [transaction]
 image:
   path: /assets/img/posts/transaction-propagation/cover.png
   alt: Transaction 전파

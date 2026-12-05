@@ -2,7 +2,7 @@
 title: "[스프링] Cookie 와 ResponseCookie 의 차이점이 뭔가요?"
 date: 2026-01-23 04:10:04 +0900
 categories: [스프링]
-tags: []
+tags: [web]
 image:
   path: /assets/img/posts/cookie-vs-responsecookie/cover.png
   alt: Cookie 와 ResponseCookie 의 차이점이 뭔가요?

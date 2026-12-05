@@ -2,7 +2,7 @@
 title: "[스프링] Spring Security의 동작 원리"
 date: 2025-10-25 03:55:40 +0900
 categories: [스프링]
-tags: []
+tags: [auth]
 image:
   path: /assets/img/posts/spring-security-architecture/cover.png
   alt: Spring Security의 동작 원리

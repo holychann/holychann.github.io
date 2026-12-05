@@ -2,7 +2,7 @@
 title: "[DevOps] Spring Boot 모니터링, Prometheus + Grafana 분리 및 도입하기"
 date: 2026-01-21 04:06:32 +0900
 categories: [DevOps]
-tags: []
+tags: [monitoring]
 image:
   path: /assets/img/posts/spring-boot-prometheus-grafana/cover.png
   alt: Spring Boot 모니터링, Prometheus + Grafana 분리 및 도입하기

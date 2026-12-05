@@ -2,7 +2,7 @@
 title: "DynamoDB 접근 키를 없애기 위해 Secrets Manager 대신 IAM 역할을 선택한 이유"
 date: 2026-11-21 20:27:22 +0900
 categories: [보안]
-tags: []
+tags: [aws, auth]
 image:
   path: /assets/img/posts/dynamodb-iam-role/cover.png
   alt: "DynamoDB 접근 키를 없애기 위해 Secrets Manager 대신 IAM 역할을 선택한 이유"

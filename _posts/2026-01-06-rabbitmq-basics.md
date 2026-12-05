@@ -2,7 +2,7 @@
 title: "[아키텍처] RabbitMQ 개념"
 date: 2026-01-06 04:05:02 +0900
 categories: [아키텍처]
-tags: []
+tags: [message-queue]
 image:
   path: /assets/img/posts/rabbitmq-basics/cover.png
   alt: RabbitMQ 개념

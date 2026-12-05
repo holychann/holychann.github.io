@@ -2,7 +2,7 @@
 title: "[스프링] AOP 개념과 @Aspect"
 date: 2026-05-21 04:15:23 +0900
 categories: [스프링]
-tags: []
+tags: [aop]
 image:
   path: /assets/img/posts/spring-aop-aspect/cover.png
   alt: AOP 개념과 @Aspect
