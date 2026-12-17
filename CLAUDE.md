@@ -144,6 +144,9 @@ giscus GitHub 앱은 이 저장소에만 설치돼 있다. 슬러그(URL)를 바
   셋 다 HTML 태그 인증이라 `_config.yml`의 `webmaster_verifications` 값을 지우면 인증이 풀린다.
   Naver 태그는 jekyll-seo-tag가 지원하지 않아 `_includes/metadata-hook.html`이 출력한다.
   Claude 크롬 확장은 네이버 사이트에 접근하지 못하므로, 서치어드바이저 화면 조작(소유확인, 사이트맵 제출)은 사용자가 직접 한다.
+- 네이버 서치어드바이저에는 `sitemap.xml`과 `/rss.xml`을 제출해 두었다 (2026-12-18).
+  `/rss.xml`은 저장소 루트의 `rss.xml`이 만드는 RSS 2.0 피드로, 항목 요약에 글의 `description`을 쓴다.
+  테마가 만드는 `/feed.xml`(Atom)은 네이버 RSS 제출에서 "사이트맵/RSS 형식이 올바르지 않습니다"로 거부되므로 `rss.xml`을 지우지 않는다.
 - HTTPS 강제(Settings → Pages의 Enforce HTTPS)는 켜져 있다.
 
 ## 남은 작업
