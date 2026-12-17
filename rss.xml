@@ -1,0 +1,31 @@
+---
+layout: null
+# 네이버 서치어드바이저 "RSS 제출"용 RSS 2.0 피드.
+# 테마가 만드는 /feed.xml(Atom)은 네이버에서 "사이트맵/RSS 형식이 올바르지 않습니다"로 거부됐다.
+# /feed.xml은 구독기용으로 그대로 두고, 네이버에는 이 파일(/rss.xml)을 제출한다.
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }}</title>
+    <link>{{ "/" | absolute_url }}</link>
+    <description>{{ site.description | strip | xml_escape }}</description>
+    <language>{{ site.lang | default: "ko" }}</language>
+    <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+    <atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml"/>
+    {%- for post in site.posts limit: 50 %}
+    {%- assign post_url = post.url | absolute_url %}
+    {%- assign fallback = post.content | strip_html | normalize_whitespace | truncate: 200 %}
+    <item>
+      <title>{{ post.title | xml_escape }}</title>
+      <link>{{ post_url }}</link>
+      <guid isPermaLink="true">{{ post_url }}</guid>
+      <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+      {%- for category in post.categories %}
+      <category>{{ category | xml_escape }}</category>
+      {%- endfor %}
+      <description>{{ post.description | default: fallback | xml_escape }}</description>
+    </item>
+    {%- endfor %}
+  </channel>
+</rss>
