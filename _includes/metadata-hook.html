@@ -1,4 +1,12 @@
 {% comment %}
+  네이버 서치어드바이저 소유확인 태그. jekyll-seo-tag가 네이버를 지원하지 않아 여기서 직접 넣는다.
+  값은 _config.yml의 webmaster_verifications.naver. 비어 있으면 아무것도 출력하지 않는다.
+{% endcomment %}
+{% if site.webmaster_verifications.naver %}
+  <meta name="naver-site-verification" content="{{ site.webmaster_verifications.naver }}">
+{% endif %}
+
+{% comment %}
   데스크톱 사이드바: 메뉴의 링크를 눌러 다른 페이지로 가도, 마우스가 메뉴 위에 있는 동안은 펼친 채로 둔다.
   (페이지가 바뀌면 브라우저가 마우스를 다시 움직일 때까지 :hover를 잃어 메뉴가 접혀 버리기 때문)
   링크를 누를 때 sessionStorage에 표시를 남기고, 다음 페이지에서 html.sidebar-keep으로 바로 펼친다.

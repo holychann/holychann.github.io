@@ -53,7 +53,8 @@ social:
 # Site Verification Settings
 webmaster_verifications:
   google: 9gk6WKG9kwnrF7DPwpICjSu7PU4gCea0UewXNRyFD28
-  bing: # fill in your Bing verification code
+  bing: 35FC1CA4E48ED0BD3727867A94BD432B # Bing Webmaster Tools. 지우면 인증이 풀린다
+  naver: # 네이버 서치어드바이저 HTML 태그의 content 값 (_includes/metadata-hook.html이 출력한다)
   alexa: # fill in your Alexa verification code
   yandex: # fill in your Yandex verification code
   baidu: # fill in your Baidu verification code
