@@ -3,6 +3,7 @@ title: "Redis 에서 파이프라이닝을 적용했는데 왜 느려질까?"
 date: 2026-07-20 04:19:38 +0900
 categories: [데이터베이스]
 tags: [cache]
+description: "캐시 네 개를 지우는 왕복을 줄이려고 Redis 파이프라이닝을 적용했는데 처리 시간이 약 4배 늘었습니다. 원인은 파이프라인을 실행할 때마다 새로 생성되던, 풀링되지 않은 전용 연결이었습니다."
 image:
   path: /assets/img/posts/redis-pipelining-slower/cover.png
   alt: "Redis 에서 파이프라이닝을 적용했는데 왜 느려질까?"

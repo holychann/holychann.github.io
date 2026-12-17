@@ -3,6 +3,7 @@ title: "[스프링] Transaction 전파"
 date: 2025-08-29 03:50:20 +0900
 categories: [스프링]
 tags: [transaction]
+description: "트랜잭션이 이미 진행 중인데 또 트랜잭션이 시작되면 어떻게 될까? 기본적으로 외부 트랜잭션에 합류해 하나의 트랜잭션처럼 동작한다. 커밋·롤백 원칙과 REQUIRED, REQUIRES_NEW 등 전파 옵션을 함께 다룬다."
 image:
   path: /assets/img/posts/transaction-propagation/cover.png
   alt: Transaction 전파

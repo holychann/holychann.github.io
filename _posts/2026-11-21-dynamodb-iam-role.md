@@ -3,6 +3,7 @@ title: "DynamoDB 접근 키를 없애기 위해 Secrets Manager 대신 IAM 역�
 date: 2026-11-21 20:27:22 +0900
 categories: [보안]
 tags: [aws, auth]
+description: ".env에 두던 DynamoDB 접근용 AWS 액세스 키를 서버에서 없애려고 Secrets Manager, Lambda, IAM 역할을 비교했습니다. 서버에 시크릿 값을 남기지 않으면서 새로 관리할 것도 늘리지 않는 선택지는 EC2에 IAM 역할을 붙이는 방식이었습니다."
 image:
   path: /assets/img/posts/dynamodb-iam-role/cover.png
   alt: "DynamoDB 접근 키를 없애기 위해 Secrets Manager 대신 IAM 역할을 선택한 이유"

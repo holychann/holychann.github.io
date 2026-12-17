@@ -3,6 +3,7 @@ title: "[스프링] Cookie 와 ResponseCookie 의 차이점이 뭔가요?"
 date: 2026-01-23 04:10:04 +0900
 categories: [스프링]
 tags: [web]
+description: "쿠키가 정상적으로 저장되지 않는 문제를 겪고 쿠키 동작 방식을 다시 살펴봤다. Servlet 표준인 Cookie와 Spring의 ResponseCookie가 어떻게 다르고 각각 언제 사용하는지, SameSite·Secure·HttpOnly 등 옵션과 함께 정리했다."
 image:
   path: /assets/img/posts/cookie-vs-responsecookie/cover.png
   alt: Cookie 와 ResponseCookie 의 차이점이 뭔가요?

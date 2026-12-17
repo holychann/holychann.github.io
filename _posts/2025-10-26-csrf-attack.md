@@ -3,6 +3,7 @@ title: "[보안] CSRF 공격"
 date: 2025-10-26 03:57:57 +0900
 categories: [보안]
 tags: [web]
+description: "CSRF는 로그인된 사용자는 원하지 않지만 해커가 원하는 요청을 유도하는 공격 기법이다. GET 요청이 서버의 리소스 상태를 바꾸면 안 되는 이유와, 쿠키-세션·JWT 인증 방식에 따라 위험성이 어떻게 달라지는지 살펴본다."
 image:
   path: /assets/img/posts/csrf-attack/cover.png
   alt: CSRF 공격

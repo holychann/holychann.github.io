@@ -3,6 +3,7 @@ title: "[스프링] 프록시 패턴과 데코레이터 패턴"
 date: 2026-01-31 04:12:05 +0900
 categories: [스프링]
 tags: [aop]
+description: "데코레이터 패턴도 프록시 패턴이라고 할 수 있지만 둘은 의도가 다르다. 프록시 패턴은 다른 객체에 대한 접근을 제어하기 위한 것이고, 데코레이터 패턴은 객체에 추가 기능을 동적으로 더하기 위한 것이다."
 image:
   path: /assets/img/posts/proxy-vs-decorator-pattern/cover.png
   alt: 프록시 패턴과 데코레이터 패턴

@@ -3,6 +3,7 @@ title: "[DevOps] Spring Boot 모니터링, Prometheus + Grafana 분리 및 도�
 date: 2026-01-21 04:06:32 +0900
 categories: [DevOps]
 tags: [monitoring]
+description: "Spring Boot API 서버에 Prometheus와 Grafana로 모니터링을 도입한다. API 서버, Prometheus, Grafana를 각각 분리해 배포하는 설정을 Fly.io와 EC2 기준으로 정리했다."
 image:
   path: /assets/img/posts/spring-boot-prometheus-grafana/cover.png
   alt: Spring Boot 모니터링, Prometheus + Grafana 분리 및 도입하기

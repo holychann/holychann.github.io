@@ -3,6 +3,7 @@ title: "Redis를 도입하며 정리한 핵심 개념"
 date: 2026-06-15 04:16:40 +0900
 categories: [데이터베이스]
 tags: [cache]
+description: "프로젝트에 Redis를 도입하며 Redis가 무엇인지부터 정리했다. 인메모리 저장소의 특징, 싱글스레드여도 빠른 이유, 핵심 자료구조, 캐싱·세션 저장소·랭킹 같은 사용 사례, RDB와 AOF 영속성까지 다룬다."
 image:
   path: /assets/img/posts/redis-core-concepts/cover.png
   alt: Redis를 도입하며 정리한 핵심 개념

@@ -3,6 +3,7 @@ title: "DB는 디스크에서 어떻게 데이터를 읽을까?"
 date: 2026-08-30 04:24:56 +0900
 categories: [데이터베이스]
 tags: [db]
+description: "데이터베이스는 디스크의 데이터를 Page 단위로 읽고, 순차 I/O와 랜덤 I/O 중 어떤 방식으로 읽느냐에 따라 성능에 큰 차이가 납니다. 두 방식의 차이와, 조회할 데이터의 비율이 높으면 인덱스보다 Full Table Scan이 더 빠를 수 있는 이유를 정리했습니다."
 image:
   path: /assets/img/posts/sequential-vs-random-io/cover.png
   alt: "DB는 디스크에서 어떻게 데이터를 읽을까?"

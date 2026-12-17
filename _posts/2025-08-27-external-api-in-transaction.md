@@ -3,6 +3,7 @@ title: "[스프링] 트랜잭션 내에서 외부 API 호출 시 문제점"
 date: 2025-08-27 03:43:59 +0900
 categories: [스프링]
 tags: [transaction]
+description: "AI 호출과 DB 저장을 하나의 @Transactional 메소드로 묶었더니, 4명이 동시에 요청하자 서버가 느려지고 500 에러까지 발생했다. 트랜잭션 범위를 최소화하고 CQRS 패턴과 오케스트레이터 서비스로 분리한 과정을 정리했다."
 image:
   path: /assets/img/posts/external-api-in-transaction/cover.png
   alt: 트랜잭션 내에서 외부 API 호출 시 문제점

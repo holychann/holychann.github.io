@@ -3,6 +3,7 @@ title: "[암호학] 대칭키와 비대칭키 이해하기"
 date: 2025-08-24 02:37:57 +0900
 categories: [보안]
 tags: [cryptography]
+description: "대칭키는 하나의 같은 키로 암호화와 복호화를 하고, 비대칭키는 공개 키로 암호화해 프라이빗 키로 복호화한다. HTTPS의 TLS Handshake는 비대칭키로 대칭키(세션 키)를 교환한 뒤 대칭키로 데이터를 주고받는다."
 image:
   path: /assets/img/posts/symmetric-asymmetric-key/cover.png
   alt: 대칭키와 비대칭키 이해하기

@@ -3,6 +3,7 @@ title: "[암호학] 디지털 서명(전자 서명)"
 date: 2025-08-25 03:32:21 +0900
 categories: [보안]
 tags: [cryptography]
+description: "디지털 서명은 문서가 중간에 변하지 않았는지(무결성)와 정말 그 사람이 보낸 것이 맞는지(인증)를 확인합니다. 문서의 해시값을 프라이빗키로 암호화해 서명하고, 받는 사람은 공개키로 검증합니다."
 image:
   path: /assets/img/posts/digital-signature/cover.png
   alt: 디지털 서명(전자 서명)

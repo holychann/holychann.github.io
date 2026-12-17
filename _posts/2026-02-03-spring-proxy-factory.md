@@ -3,6 +3,7 @@ title: "[스프링] 프록시 팩토리"
 date: 2026-02-03 04:13:18 +0900
 categories: [스프링]
 tags: [aop]
+description: "스프링의 프록시 팩토리는 인터페이스가 있으면 JDK 동적 프록시를, 구체 클래스만 있으면 CGLIB를 사용한다. 개발자는 Advice만 만들면 된다. 포인트컷, 어드바이스, 어드바이저가 각각 무엇인지도 함께 정리했다."
 image:
   path: /assets/img/posts/spring-proxy-factory/cover.png
   alt: 프록시 팩토리

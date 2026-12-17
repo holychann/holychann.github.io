@@ -3,6 +3,7 @@ title: "[아키텍처] RabbitMQ 개념"
 date: 2026-01-06 04:05:02 +0900
 categories: [아키텍처]
 tags: [message-queue]
+description: "RabbitMQ는 애플리케이션 간 메시지를 안전하게 전달하기 위한 메시지 브로커입니다. Producer, Queue, Consumer의 역할과 동작 방식을 폴링 시스템 예시로 정리하고, 실패한 메시지의 재시도와 DLQ도 다룹니다."
 image:
   path: /assets/img/posts/rabbitmq-basics/cover.png
   alt: RabbitMQ 개념

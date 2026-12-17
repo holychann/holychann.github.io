@@ -3,6 +3,7 @@ title: "[스프링] Spring Security의 동작 원리"
 date: 2025-10-25 03:55:40 +0900
 categories: [스프링]
 tags: [auth]
+description: "스프링 시큐리티는 WAS의 필터단에서 클라이언트의 요청을 가로채 시큐리티 로직을 수행한다. 여러 필터가 모여 필터 체인을 이루는 구조와, 여러 개의 SecurityFilterChain을 등록해 securityMatchers로 경로를 매핑하는 방법을 다룬다."
 image:
   path: /assets/img/posts/spring-security-architecture/cover.png
   alt: Spring Security의 동작 원리

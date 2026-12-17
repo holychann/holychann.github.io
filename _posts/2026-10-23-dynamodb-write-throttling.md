@@ -3,6 +3,7 @@ title: "DynamoDB에서 발생한 저장 지연의 원인을 찾아서"
 date: 2026-10-23 04:25:56 +0900
 categories: [데이터베이스]
 tags: [db, aws]
+description: "DynamoDB에 약 300행을 저장하는 데 19초 가까이 걸렸습니다. 원인은 순차 저장 방식이 아니라 1 WCU로 설정된 쓰기 용량과 스로틀링이었고, 온디맨드로 바꾼 뒤 1.8초로 줄었습니다."
 image:
   path: /assets/img/posts/dynamodb-write-throttling/cover.png
   alt: "DynamoDB에서 발생한 저장 지연의 원인을 찾아서"

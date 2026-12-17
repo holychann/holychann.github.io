@@ -3,6 +3,7 @@ title: "[DevOps] 스프링 CI/CD 파이프라인 직접 구축"
 date: 2025-10-21 03:52:33 +0900
 categories: [DevOps]
 tags: [ci-cd]
+description: "GitHub Actions workflow 파일을 작성해 스프링 프로젝트의 CI/CD를 구축한다. main 브랜치에 push하면 Gradle로 빌드하고, 도커 이미지를 도커 허브에 푸시한 뒤 Fly.io에 배포하는 과정을 단계별로 설명한다."
 render_with_liquid: false
 image:
   path: /assets/img/posts/spring-cicd-pipeline/cover.png

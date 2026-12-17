@@ -3,6 +3,7 @@ title: "[스프링] PK 생성 전략과 TSID"
 date: 2025-12-05 04:00:44 +0900
 categories: [스프링]
 tags: [db]
+description: "Auto Increment PK는 쿼리 파라미터만 바꿔도 다른 레코드에 접근할 수 있다. UUID, 랜덤 64비트 숫자, Snowflake를 검토하다 JPA save()의 제약을 마주했고, Long 타입을 유지하면서 구현이 단순한 TSID를 선택했다."
 image:
   path: /assets/img/posts/pk-strategy-tsid/cover.png
   alt: PK 생성 전략과 TSID

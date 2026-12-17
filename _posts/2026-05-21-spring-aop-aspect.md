@@ -3,6 +3,7 @@ title: "[스프링] AOP 개념과 @Aspect"
 date: 2026-05-21 04:15:23 +0900
 categories: [스프링]
 tags: [aop]
+description: "실행 시간을 확인하는 같은 코드가 모든 서비스 메서드에 반복되어 AOP를 도입했다. AOP의 주요 용어와 스프링 AOP가 프록시 방식으로 동작하는 원리, @Aspect로 Advisor를 만드는 방법과 Advice 종류를 정리했다."
 image:
   path: /assets/img/posts/spring-aop-aspect/cover.png
   alt: AOP 개념과 @Aspect

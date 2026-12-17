@@ -3,6 +3,7 @@ title: "DB 인덱스가 B+Tree 계열 자료구조를 사용하는 이유"
 date: 2026-08-26 04:22:54 +0900
 categories: [데이터베이스]
 tags: [db]
+description: "균형 잡힌 BST도 O(log N) 탐색이 가능한데 데이터베이스는 왜 B-Tree 계열을 사용할까요? 한 노드가 많은 자식을 가져 트리의 높이가 낮아지면 Disk I/O 횟수가 줄고, B+Tree는 Leaf 노드가 연결되어 범위 탐색에도 유리하기 때문입니다."
 image:
   path: /assets/img/posts/db-index-bplus-tree/cover.png
   alt: "DB 인덱스가 B+Tree 계열 자료구조를 사용하는 이유"

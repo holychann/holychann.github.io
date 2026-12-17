@@ -3,6 +3,7 @@ title: "가변적인 데이터를 저장하는 방법: RDB의 JSONB vs NoSQL"
 date: 2026-08-11 04:21:08 +0900
 categories: [데이터베이스]
 tags: [db]
+description: "구조가 일정하지 않은 가변적인 데이터를 저장하려고 RDB의 jsonb 타입과 NoSQL을 비교했습니다. DynamoDB를 선택한 이유는 스키마가 유연해서가 아니라 데이터 간의 관계가 적고, 생명주기가 명확하며, 관리 비용이 적기 때문입니다."
 image:
   path: /assets/img/posts/jsonb-vs-nosql/cover.png
   alt: "가변적인 데이터를 저장하는 방법: RDB의 JSONB vs NoSQL"

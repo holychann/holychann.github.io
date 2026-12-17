@@ -3,6 +3,7 @@ title: "[아키텍처] Kafka 와 RabbitMQ 비교와 선택의 이유"
 date: 2026-01-06 04:02:34 +0900
 categories: [아키텍처]
 tags: [message-queue]
+description: "Spring Scheduler 폴링의 직렬 처리 한계를 해결하려고 메시지 브로커를 도입하며 Kafka와 RabbitMQ를 비교했다. 200개 내외의 이벤트를 처리하는 현재 규모에서 RabbitMQ를 선택한 이유와, Kafka로 전환 가능하게 설계한 방식을 기록했다."
 image:
   path: /assets/img/posts/kafka-vs-rabbitmq/cover.png
   alt: Kafka 와 RabbitMQ 비교와 선택의 이유

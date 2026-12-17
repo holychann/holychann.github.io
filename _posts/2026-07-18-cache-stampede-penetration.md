@@ -3,6 +3,7 @@ title: "Redis를 도입했는데 왜 DB에 부하가 생길까?"
 date: 2026-07-18 04:18:01 +0900
 categories: [데이터베이스]
 tags: [cache]
+description: "캐시를 도입해도 DB에 부하가 생길 수 있습니다. 다수의 캐시가 비슷한 시점에 만료되는 캐시 쇄도와, 없는 데이터를 반복 조회하는 캐시 관통이 어떻게 발생하는지와 지터, 빈 값 캐싱으로 완화하는 방법을 정리했습니다."
 image:
   path: /assets/img/posts/cache-stampede-penetration/cover.png
   alt: Redis를 도입했는데 왜 DB에 부하가 생길까?
