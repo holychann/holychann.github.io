@@ -26,6 +26,11 @@ description: >- # used by seo meta and the atom feed
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
 url: "https://blog.holychan.dev"
 
+# 구조화 데이터(JSON-LD)의 author로 쓰인다. 화면에 보이는 작성자 이름은 아래 social.name이 맡는다.
+author:
+  name: 성찬
+  url: https://blog.holychan.dev/about/
+
 github:
   username: holychann # change to your GitHub username
 
