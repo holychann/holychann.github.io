@@ -49,6 +49,7 @@ giscus GitHub 앱은 이 저장소에만 설치돼 있다. 슬러그(URL)를 바
 
 - 볼트: `/Users/holychan/Library/Mobile Documents/iCloud~md~obsidian/Documents`
   - 블로그 초안: `01_블로그/` (파일명 = `NN_한글 제목`, 이름이 바뀔 수 있으니 매번 찾는다)
+  - 글 작성 예정 목록(글감 백로그): `01_블로그/00_글 작성 예정 목록.md`. 볼트에만 두고 저장소에는 올리지 않는다.
   - velog에서 옮겨 온 글: `01_벨로그/`
   - 첨부 이미지: `99_Attachments/`
   - 템플릿: `98_Templates/03_Blog.md` (코어 Templates 플러그인, `{{title}}` `{{date}}` 문법)
@@ -61,12 +62,15 @@ giscus GitHub 앱은 이 저장소에만 설치돼 있다. 슬러그(URL)를 바
 순서:
 
 1. 노트를 읽고 front matter 점검 (title, categories, tags, description). 비었거나 이상하면 사용자에게 알린다.
+   `description`은 비워 둔 채 발행하지 않는다 (아래 "검색 노출" 참고).
 2. 영문 소문자·하이픈 슬러그를 제안하고 **사용자 확인을 한 번 받는다** (URL `/posts/<슬러그>/`로 굳어짐).
 3. `_posts/YYYY-MM-DD-<슬러그>.md`로 복사한다.
    - `date`는 발행 시각으로 바꾼다. `+0900` 필수. 현재보다 미래면 목록에 안 나온다.
    - 템플릿의 `#` 가이드 주석 블록은 지운다.
 4. 본문에 쓰인 이미지를 `99_Attachments/`에서 `assets/img/posts/<슬러그>/`로 복사한다.
    파일명은 공백 없는 영문으로 바꾼다 (예: `Pasted image 2026….png` → `01-arch.png`).
+   복사한 PNG는 용량을 줄인다. 품질이 85 아래로 떨어지는 파일은 원본 그대로 남는다:
+   `pngquant --quality=85-98 --speed 1 --strip --skip-if-larger --ext .png --force assets/img/posts/<슬러그>/*.png`
 5. Obsidian 전용 문법을 Chirpy 문법으로 바꾼다.
 
    | Obsidian | Chirpy |
@@ -124,6 +128,19 @@ giscus GitHub 앱은 이 저장소에만 설치돼 있다. 슬러그(URL)를 바
   본문 타이포그래피(velog 값)는 `assets/css/jekyll-theme-chirpy.scss`에 있다.
 - 로컬 검증 빌드는 `--disable-disk-cache`를 붙인다. 사용자가 띄워 둔 `jekyll s`가
   옛 설정으로 `.jekyll-cache`를 덮어써 결과가 틀어질 수 있다 (CI는 캐시를 쓰지 않음).
+
+## 검색 노출 (SEO)
+
+- `description`: 검색 결과 요약, 구조화 데이터, 홈 목록에 쓰이고 **글 제목 바로 아래에도 표시된다**.
+  비우면 본문 첫 줄이 대신 나가는데, 소제목(`들어가며`, `개요`)만 나가는 경우가 많다.
+  글의 핵심(무슨 문제였고 결론이 무엇인지)을 앞 문장에 두고, 글 본문의 말투를 따른다.
+- 작성자: `_config.yml`의 `author`가 구조화 데이터(JSON-LD)의 `author`로 나간다.
+- 수정일: `_plugins/posts-lastmod-hook.rb`가 git 이력에서 **본문이 바뀐 커밋만** 수정으로 센다.
+  front matter(태그, description)만 바꾼 커밋은 수정일을 바꾸지 않는다.
+  본문 문법만 고친 커밋도 수정으로 잡히므로, 수정일을 직접 정하려면 front matter에 `last_modified_at`을 적는다.
+- 이미지 크기: `_plugins/image-dimensions.rb`가 본문 PNG에 `width`/`height`를 자동으로 넣는다
+  (이미지가 늦게 뜰 때 본문이 밀리는 것을 막는다). 본문에 크기를 따로 적지 않아도 된다.
+- 등록한 검색 도구는 Google Search Console뿐이다. Bing·Naver는 아직 등록하지 않았다.
 
 ## 남은 작업
 
