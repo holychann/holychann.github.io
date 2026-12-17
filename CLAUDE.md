@@ -140,7 +140,11 @@ giscus GitHub 앱은 이 저장소에만 설치돼 있다. 슬러그(URL)를 바
   본문 문법만 고친 커밋도 수정으로 잡히므로, 수정일을 직접 정하려면 front matter에 `last_modified_at`을 적는다.
 - 이미지 크기: `_plugins/image-dimensions.rb`가 본문 PNG에 `width`/`height`를 자동으로 넣는다
   (이미지가 늦게 뜰 때 본문이 밀리는 것을 막는다). 본문에 크기를 따로 적지 않아도 된다.
-- 등록한 검색 도구는 Google Search Console뿐이다. Bing·Naver는 아직 등록하지 않았다.
+- 검색 도구: Google Search Console, Bing Webmaster Tools, Naver 서치어드바이저에 등록한다 (Bing·Naver는 2026-12-18).
+  셋 다 HTML 태그 인증이라 `_config.yml`의 `webmaster_verifications` 값을 지우면 인증이 풀린다.
+  Naver 태그는 jekyll-seo-tag가 지원하지 않아 `_includes/metadata-hook.html`이 출력한다.
+  Claude 크롬 확장은 네이버 사이트에 접근하지 못하므로, 서치어드바이저 화면 조작(소유확인, 사이트맵 제출)은 사용자가 직접 한다.
+- HTTPS 강제(Settings → Pages의 Enforce HTTPS)는 켜져 있다.
 
 ## 남은 작업
 
