@@ -113,6 +113,7 @@ giscus GitHub 앱은 이 저장소에만 설치돼 있다. 슬러그(URL)를 바
 | `cryptography` | 대칭키·비대칭키, 전자 서명 |
 | `message-queue` | 메시지 브로커 |
 | `ci-cd` | 빌드·배포 파이프라인 |
+| `iac` | 인프라 코드화 (Terraform) |
 | `monitoring` | 메트릭 수집, 대시보드 |
 | `aws` | AWS 서비스 운영 |
 
