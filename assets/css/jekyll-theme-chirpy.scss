@@ -119,6 +119,17 @@ body:has(article[data-toc]) #access-recent-categories {
   display: none;
 }
 
+/* 글 설명(front matter의 description) 숨김: 글 제목 아래, 홈 목록, 관련 글. 검색 엔진용 메타 태그와 RSS에는 그대로 나간다 */
+.post-desc,
+#related-posts .card-body > div.text-muted {
+  display: none;
+}
+
+/* 테마가 넓은 화면(768px 이상)에서 display: inherit !important로 다시 보이게 하므로 같은 선택자로 덮는다 */
+#post-list .card .card-body .card-text {
+  display: none !important;
+}
+
 /* 글 본문의 굵은 글씨(**…**)는 강조 파랑(--bold-color). 링크 안의 굵은 글씨는 링크 색 유지 */
 article[data-toc] .content {
   strong,
