@@ -52,7 +52,7 @@
     margin-bottom: 1.125rem;
   }
 
-  /* 제목: velog 값 (h2 2rem, h3 1.5rem, h4 1.125rem) */
+  /* 제목: 큰 단락일수록 위 여백을 넓게 둔다. h4는 본문(1.125rem)보다 크게 해서 굵은 본문과 구분한다 */
   h2,
   h3,
   h4 {
@@ -64,6 +64,7 @@
 
   h2 {
     font-size: 2rem;
+    margin-top: 4rem;
   }
 
   h3 {
@@ -71,7 +72,21 @@
   }
 
   h4 {
-    font-size: 1.125rem;
+    font-size: 1.25rem;
+    margin-top: 2rem;
+  }
+
+  /* 글 맨 앞이나 구분선(---) 바로 다음은 이미 나뉘어 있으므로 덜 벌린다 */
+  > h2:first-child,
+  hr + h2 {
+    margin-top: 2.5rem;
+  }
+
+  /* 제목 바로 아래 제목은 한 묶음으로 보이게 붙인다 */
+  h2 + h3,
+  h2 + h4,
+  h3 + h4 {
+    margin-top: 1.5rem;
   }
 
   /* 제목 오른쪽 # 앵커 숨김 */
@@ -84,6 +99,17 @@
     margin-top: 3rem;
     margin-bottom: 3rem;
   }
+
+  /* 제목 바로 아래 이미지는 앞 문단보다 제목에 가깝게 (문단 여백 1.125rem이 더해져 1.5rem이 된다) */
+  :is(h2, h3, h4) + p > a.popup:first-child {
+    margin-top: 0.375rem;
+  }
+}
+
+/* 글 본문의 h2에만 얇은 밑줄 (정보 페이지 제외) */
+article[data-toc] .content h2 {
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--text-color) 18%, transparent);
 }
 
 /* 오른쪽 패널 '최근 카테고리' (_includes/update-list.html) */
@@ -416,6 +442,7 @@ article:has(> .content > .about) > .content {
 
     h2 {
       font-size: 1.75rem;
+      margin-top: 3.25rem;
     }
 
     h3 {
@@ -423,7 +450,19 @@ article:has(> .content > .about) > .content {
     }
 
     h4 {
-      font-size: 1rem;
+      font-size: 1.125rem;
+      margin-top: 1.625rem;
+    }
+
+    > h2:first-child,
+    hr + h2 {
+      margin-top: 2rem;
+    }
+
+    h2 + h3,
+    h2 + h4,
+    h3 + h4 {
+      margin-top: 1.25rem;
     }
 
     a.popup {
