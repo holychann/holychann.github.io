@@ -122,6 +122,7 @@ giscus GitHub 앱은 이 저장소에만 설치돼 있다. 슬러그(URL)를 바
 | `iac` | 인프라 코드화 (Terraform) |
 | `monitoring` | 메트릭 수집, 대시보드 |
 | `aws` | AWS 서비스 운영 |
+| `ai` | AI 활용 경험, 개발자의 역할 |
 
 ## Chirpy 주의사항
 
